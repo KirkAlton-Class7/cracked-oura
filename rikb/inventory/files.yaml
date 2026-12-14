@@ -1,0 +1,24 @@
+revision: db254b2790bef4035c4f6534ec6bac76e16ed9d1
+total: 96
+root_landmarks:
+  - README.md
+file_groups:
+  - extension: .py
+    count: 18
+    kind: Python
+  - extension: .ts
+    count: 13
+    kind: TypeScript
+  - extension: .js
+    count: 3
+    kind: JavaScript
+  - extension: .png
+    count: 2
+    kind: PNG
+  - extension: .md
+    count: 1
+    kind: Markdown
+  - extension: .svg
+    count: 1
+    kind: SVG
+reproduce: git ls-tree -r --name-only <revision>
